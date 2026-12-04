@@ -10,7 +10,7 @@ return {
 	["Raptor"] = "Raptor",
 
 	-- Step 1: Learn to ride
-	["Learn to ride"] = "Lerne reiten",
+	["Learn to ride"] = "Reiten lernen",
 	-- {npc:7953} Xar'Ti · {npc:7952} Zjolnir · {area:367} Sen'jin Village · {zone:1411} Durotar · {skill:762} Riding · {faction:530} Darkspear Trolls · {quest:97200} Learning to Ride
 	["{npc:7953} and {npc:7952}'s raptors are in {area:367} on the {zone:1411} coast. At 40 {npc:7953} teaches {skill:762} to Trolls for 100g (10% less at Honored with {faction:530}). Take {npc:7953}'s quest, {quest:97200}, as you train: it sends you to {npc:7952} for your free first raptor. Other races learn {skill:762}, and get their own free first mount, at their own race's riding trainer."] = "",
 	-- {npc:7953} Xar'Ti

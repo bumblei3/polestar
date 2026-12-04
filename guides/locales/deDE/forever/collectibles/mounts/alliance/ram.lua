@@ -10,7 +10,7 @@ return {
 	["Ram"] = "Widder",
 
 	-- Step 1: Learn to ride
-	["Learn to ride"] = "Lerne reiten",
+	["Learn to ride"] = "Reiten lernen",
 	-- {area:803} Amberstill Ranch · {area:131} Kharanos · {zone:1432} Loch Modan · {npc:4772} Ultham Ironhorn · {npc:1261} Veron Amberstill · {skill:762} Riding · {faction:47} Ironforge · {quest:97018} Learning to Ride
 	["{area:803} is east of {area:131} on the road to {zone:1432}; {npc:4772} stands beside {npc:1261}'s rams. At 40 {npc:4772} teaches {skill:762} to Dwarves for 100g (10% less at Honored with {faction:47}). Take {npc:4772}'s quest, {quest:97018}, as you train: it sends you to {npc:1261} for your free first ram. Other races learn {skill:762}, and get their own free first mount, at their own race's riding trainer."] = "",
 	-- {npc:4772} Ultham Ironhorn

@@ -193,7 +193,7 @@ return {
 	["{npc:6286}, south of the inn: Camping 101 asks you to learn it"] = "{npc:6286}, südlich vom Gasthaus: Camping 101 verlangt, dass du es lernst",
 
 	-- Step 30: Cyndra Kindwhisper
-	["talk to the trainer"] = "sprich mit dem Lehrer",
+	["talk to the trainer"] = "Sprich mit dem Lehrer",
 	-- {npc:3603} Cyndra Kindwhisper · {npc:6286} Zarrin
 	["{npc:3603}, beside {npc:6286}"] = "{npc:3603}, neben {npc:6286}",
 

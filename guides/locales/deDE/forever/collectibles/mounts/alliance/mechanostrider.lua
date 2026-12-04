@@ -10,7 +10,7 @@ return {
 	["Mechanostrider"] = "Roboschreiter",
 
 	-- Step 1: Learn to ride
-	["Learn to ride"] = "Lerne reiten",
+	["Learn to ride"] = "Reiten lernen",
 	-- {area:189} Steelgrill's Depot · {area:131} Kharanos · {npc:7954} Binjy Featherwhistle · {npc:7955} Milli Featherwhistle · {skill:762} Riding · {faction:54} Gnomeregan Exiles · {quest:97188} Learning to Ride
 	["{area:189} is just east of {area:131}; {npc:7954} stands beside {npc:7955}'s mechanostriders. At 40 {npc:7954} teaches {skill:762} to Gnomes for 100g (10% less at Honored with {faction:54}). Take {npc:7954}'s quest, {quest:97188}, as you train: it sends you to {npc:7955} for your free first mechanostrider. Other races learn {skill:762}, and get their own free first mount, at their own race's riding trainer."] = "",
 	-- {npc:7954} Binjy Featherwhistle

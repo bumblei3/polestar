@@ -15,7 +15,7 @@ return {
 	-- {npc:4773} Velma Warnam · {npc:4731} Zachariah Post · {area:159} Brill · {zone:1420} Tirisfal Glades · {skill:762} Riding · {faction:68} Undercity · {quest:99208} Swift as the Wind
 	["{npc:4773} and {npc:4731}'s stable are in {area:159}, {zone:1420}. At 60 {npc:4773} teaches Journeyman {skill:762} to Undead for 1,000g (10% less at Honored with {faction:68}). Take {npc:4773}'s quest, {quest:99208}, as you train: it sends you to {npc:4731} for your free first skeletal warhorse. Other races train it at their own race's riding trainer. More skeletal warhorses cost 200g each here."] = "",
 	-- {npc:4773} Velma Warnam
-	["{npc:4773}, riding trainer"] = "{npc:4773}, Reitlehrerin",
+	["{npc:4773}, riding trainer"] = "{npc:4773}, Reitlehrer",
 
 	-- Step 2: Your free skeletal warhorse
 	["Your free skeletal warhorse"] = "",

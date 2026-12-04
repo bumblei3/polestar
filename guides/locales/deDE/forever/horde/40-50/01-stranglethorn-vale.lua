@@ -29,7 +29,7 @@ return {
 	-- {quest:97203} Learning to Ride
 	["{quest:97203}: take it as you train"] = "",
 	-- {npc:4773} Velma Warnam
-	["{npc:4773}, riding trainer"] = "{npc:4773}, Reitlehrerin",
+	["{npc:4773}, riding trainer"] = "{npc:4773}, Reitlehrer",
 	-- {npc:4731} Zachariah Post · {npc:4773} Velma Warnam · {area:159} Brill
 	["Skeletal horses: {npc:4731}, beside {npc:4773} in {area:159}."] = "Skelettpferde: {npc:4731}, neben {npc:4773} in {area:159}.",
 
